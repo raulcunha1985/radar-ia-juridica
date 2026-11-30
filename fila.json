@@ -1,9 +1,54 @@
 {
- "atualizadoEm": "2026-11-29T18:43:28.836Z",
+ "atualizadoEm": "2026-11-30T23:26:09.146Z",
  "janelaDias": 45,
  "total": 147,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
+   "url": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/",
+   "resumoFeed": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) – Analisador de Projetos de Sentença foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técnica de minutas de sentença elaboradas nos Juizados Especiais. O recurso está disponível para juízes […",
+   "data": "2026-11-30",
+   "fonte": "CNJ",
+   "trilha": "juridico",
+   "coletadoEm": "2026-11-30"
+  },
+  {
+   "titulo": "Comissão debate transparência de algoritmos e moderação de conteúdo nas plataformas digitais",
+   "url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais",
+   "resumoFeed": "Kayo Magalhães / Câmara dos Deputados Fausto Pinato pediu a realização do debate A Comissão de Ciência, Tecnologia e Inovação da Câmara dos Deputados promove audiência pública na quarta-feira (2) para discutir a transparência dos algoritmos, a publicidade político-eleitoral e a moderação de conteúdo nas plataformas digitais. O debate atende a pedido do deputado Fausto Pinato (União-SP) e está marc",
+   "data": "2026-11-30",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-11-30"
+  },
+  {
+   "titulo": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "resumoFeed": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "data": "2026-11-30",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-11-30"
+  },
+  {
+   "titulo": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "resumoFeed": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "data": "2026-11-30",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-11-30"
+  },
+  {
+   "titulo": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "resumoFeed": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "data": "2026-11-30",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-11-30"
+  },
   {
    "titulo": "CNMP debate riscos da inteligência artificial e da plataformização da educação para crianças e adolescentes",
    "url": "https://www.cnmp.mp.br/portal/todas-as-noticias/19913-cnmp-debate-riscos-da-inteligencia-artificial-e-da-plataformizacao-da-educacao-para-criancas-e-adolescentes",
@@ -1281,51 +1326,6 @@
    "fonte": "OpenAI",
    "trilha": "players",
    "coletadoEm": "2026-10-28"
-  },
-  {
-   "titulo": "OAB Rio ganha ação que proíbe plataforma de oferecer petições com IA",
-   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/oab-rio-ganha-acao-que-proibe-plataforma-de-oferecer-peticoes-com-ia",
-   "resumoFeed": "A Ordem dos Advogados do Brasil, seccional do Rio de Janeiro (OABRJ) obteve na Justiça Federal uma vitória no caso envolvendo a plataforma Resolve Juizado, que oferece a elaboração automatizada de petições por meio de inteligência artificial, mediante pagamento de R$ 20. A entidade apresentou apelação para reverter decisão anterior no processo e conseguiu proibir a cobrança pelas petições disponib",
-   "data": "2026-10-15",
-   "fonte": "Agência Brasil — Justiça",
-   "trilha": "juridico",
-   "coletadoEm": "2026-10-15"
-  },
-  {
-   "titulo": "Figma announces new features to define how agents work on its platform",
-   "url": "https://techcrunch.com/2026/10/14/figma-announces-new-features-to-define-how-agents-work-on-its-platform/",
-   "resumoFeed": "Figma is also releasing its code layers feature in open beta.",
-   "data": "2026-10-15",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-15"
-  },
-  {
-   "titulo": "Bringing GPT-Rosalind to academic research labs",
-   "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-   "resumoFeed": "Introducing the Rosalind Academic Plan, offering eligible academic labs sponsored access to GPT-Rosalind and tools to advance life sciences research.",
-   "data": "2026-10-15",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-16"
-  },
-  {
-   "titulo": "Meta launches an open-weight AI model that runs on Macs",
-   "url": "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
-   "resumoFeed": "Meta and Apple have teamed up for the launch of the social media giant's newest model, Muse Spark Open, which will run locally on Apple silicon.",
-   "data": "2026-10-15",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-16"
-  },
-  {
-   "titulo": "Anthropic is letting METR researchers look under the hood with employee-level access",
-   "url": "https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access/",
-   "resumoFeed": "METR will publish its own assessments of Anthropic’s risks, incidents, and practices, and the frontier AI model maker has given up the right to block them.",
-   "data": "2026-10-15",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-16"
   }
  ]
 }
