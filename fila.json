@@ -1,9 +1,54 @@
 {
- "atualizadoEm": "2026-12-02T08:01:35.041Z",
+ "atualizadoEm": "2026-12-03T12:39:14.809Z",
  "janelaDias": 45,
- "total": 143,
+ "total": 148,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "resumoFeed": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "data": "2026-12-02",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-03"
+  },
+  {
+   "titulo": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "resumoFeed": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "data": "2026-12-02",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-03"
+  },
+  {
+   "titulo": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "resumoFeed": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+   "data": "2026-12-02",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-03"
+  },
+  {
+   "titulo": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "resumoFeed": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+   "data": "2026-12-02",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-03"
+  },
+  {
+   "titulo": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "resumoFeed": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+   "data": "2026-12-02",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-03"
+  },
   {
    "titulo": "SpaceX is planning to launch $19 billion of chips into space every year",
    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
