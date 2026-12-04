@@ -1,9 +1,18 @@
 {
- "atualizadoEm": "2026-12-03T12:39:14.809Z",
+ "atualizadoEm": "2026-12-04T19:09:48.603Z",
  "janelaDias": 45,
  "total": 148,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "resumoFeed": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+   "data": "2026-12-03",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-04"
+  },
   {
    "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -1326,15 +1335,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-10-21"
-  },
-  {
-   "titulo": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts",
-   "url": "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
-   "resumoFeed": "OpenCode is an open source AI coding agent that's become a popular alternative to Claude Code and Cursor. But hackers got into part of its online platform and stole some users’ API keys, and the AI tools it turned to for help kept refusing to look at the malicious code.",
-   "data": "2026-10-19",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-20"
   }
  ]
 }
