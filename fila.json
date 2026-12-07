@@ -1,9 +1,45 @@
 {
- "atualizadoEm": "2026-12-06T18:45:05.995Z",
+ "atualizadoEm": "2026-12-07T23:51:24.202Z",
  "janelaDias": 45,
- "total": 140,
+ "total": 139,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Comissão debate impactos da inteligência artificial no trabalho",
+   "url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+   "resumoFeed": "Vinicius Loures / Câmara dos Deputados Deputado Alfredinho: processo pode afetar o emprego e as relações de trabalho A Comissão de Trabalho da Câmara dos Deputados debate, nesta terça-feira (8), os impactos da inteligência artificial no mundo do trabalho. A audiência será realizada às 16h30, no plenário 10. O debate atende a pedido do deputado Alfredinho (PT-SP). Veja a pauta Segundo Alfredinho, a",
+   "data": "2026-12-07",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-07"
+  },
+  {
+   "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+   "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+   "resumoFeed": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+   "data": "2026-12-07",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-07"
+  },
+  {
+   "titulo": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "resumoFeed": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "data": "2026-12-07",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-07"
+  },
+  {
+   "titulo": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "resumoFeed": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "data": "2026-12-07",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-07"
+  },
   {
    "titulo": "Constituição permite modernizar relações de trabalho, diz ministra",
    "url": "https://conjur.com.br/2026-dez-05/constituicao-permite-modernizar-relacoes-de-trabalho-diz-ministra/",
@@ -1218,51 +1254,6 @@
    "fonte": "Microsoft 365",
    "trilha": "players",
    "coletadoEm": "2026-11-24"
-  },
-  {
-   "titulo": "Build more responsive apps with the Decisions API",
-   "url": "https://openai.com/index/decisions-api",
-   "resumoFeed": "Fast, focused, low-cost decisions for any application.",
-   "data": "2026-10-22",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-23"
-  },
-  {
-   "titulo": "1Password launches a way for AI agents to log in on your behalf without seeing your password",
-   "url": "https://techcrunch.com/2026/10/22/1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-your-password/",
-   "resumoFeed": "The new feature allows agents to log into a customer's personal accounts while still protecting the private credentials that secure those accounts.",
-   "data": "2026-10-22",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-23"
-  },
-  {
-   "titulo": "Canva releases its first image generation model",
-   "url": "https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/",
-   "resumoFeed": "Canva is making its new image model available to all users, promising better, more customizable performance at lower costs.",
-   "data": "2026-10-22",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-23"
-  },
-  {
-   "titulo": "OpenAI makes its Jev competitor widely available as decision model competition heats up",
-   "url": "https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor-widely-available-as-decision-model-competition-heats-up/",
-   "resumoFeed": "OpenAI is launching its decision model to the world. Can it compete with the original Jev?",
-   "data": "2026-10-22",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-23"
-  },
-  {
-   "titulo": "Uber puts all 30,000 employees on ChatGPT Work",
-   "url": "https://techcrunch.com/2026/10/22/uber-puts-all-30000-employees-on-chatgpt-work/",
-   "resumoFeed": "The ride-share giant previously deployed a much smaller pilot for ChatGPT Work but is now taking the enterprise agent company-wide.",
-   "data": "2026-10-22",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-23"
   }
  ]
 }
