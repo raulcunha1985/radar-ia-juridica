@@ -1,9 +1,45 @@
 {
- "atualizadoEm": "2026-12-08T21:57:24.679Z",
+ "atualizadoEm": "2026-12-10T00:55:47.513Z",
  "janelaDias": 45,
- "total": 138,
+ "total": 139,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Webinário apresenta ferramenta de IA que identifica litigância abusiva",
+   "url": "https://www.cnj.jus.br/webinario-apresenta-ferramenta-de-ia-que-identifica-litigancia-abusiva/",
+   "resumoFeed": "O Conselho Nacional de Justiça (CNJ), por meio do Programa Justiça 4.0, promove o Webinário Conecta: Atualizações do Bastião nesta quinta-feira (10/12), a partir das 15h. O evento será transmitido ao vivo no Microsoft Teams e no canal do CNJ no YouTube. O Bastião utiliza inteligência artificial (IA) para identificar demandas repetitivas e litigância abusiva. […] The post Webinário apresenta ferram",
+   "data": "2026-12-09",
+   "fonte": "CNJ",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-10"
+  },
+  {
+   "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "resumoFeed": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "data": "2026-12-09",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-10"
+  },
+  {
+   "titulo": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "resumoFeed": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+   "data": "2026-12-09",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-10"
+  },
+  {
+   "titulo": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "resumoFeed": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+   "data": "2026-12-09",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-10"
+  },
   {
    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -1218,33 +1254,6 @@
    "fonte": "OpenAI",
    "trilha": "players",
    "coletadoEm": "2026-10-27"
-  },
-  {
-   "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "url": "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "resumoFeed": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "data": "2026-10-24",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-25"
-  },
-  {
-   "titulo": "Block’s new voice model sounds eerily human",
-   "url": "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/",
-   "resumoFeed": "Block said that the voice model can run locally on a MacBook M4 Max",
-   "data": "2026-10-24",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-25"
-  },
-  {
-   "titulo": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-   "url": "https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/",
-   "resumoFeed": "A new study found Grok's AI overwhelmingly recommends Republican candidates while OpenAI's GPT favors Democrats, with the two AI models disagreeing in more than 90% of nearly 500 election races.",
-   "data": "2026-10-24",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-25"
   }
  ]
 }
