@@ -1,9 +1,27 @@
 {
- "atualizadoEm": "2026-12-10T00:55:47.513Z",
+ "atualizadoEm": "2026-12-11T03:33:16.582Z",
  "janelaDias": 45,
- "total": 139,
+ "total": 137,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "resumoFeed": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "data": "2026-12-10",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-11"
+  },
+  {
+   "titulo": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "resumoFeed": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "data": "2026-12-10",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-11"
+  },
   {
    "titulo": "Webinário apresenta ferramenta de IA que identifica litigância abusiva",
    "url": "https://www.cnj.jus.br/webinario-apresenta-ferramenta-de-ia-que-identifica-litigancia-abusiva/",
@@ -1218,42 +1236,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-10-28"
-  },
-  {
-   "titulo": "Fenalaw começa nesta terça-feira com debates sobre gestão e inovação",
-   "url": "https://conjur.com.br/2026-out-26/fenalaw-comeca-nesta-terca-com-debates-sobre-gestao-e-inovacao/",
-   "resumoFeed": "A partir desta terça-feira (27/10), e até quinta (29/10), a Fenalaw 2026 receberá profissionais do mercado jurídico no Transamerica Expo Center, em São Paulo, para uma programação dedicada às decisões que afetam a gestão de escritórios e departamentos jurídicos. As plenárias de abertura abordarão segurança jurídica, resultados da inteligência artificial e liderança humana, enquanto os […] O post F",
-   "data": "2026-10-26",
-   "fonte": "ConJur",
-   "trilha": "juridico",
-   "coletadoEm": "2026-10-26"
-  },
-  {
-   "titulo": "Working with academic communities to build scientific understanding",
-   "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-   "resumoFeed": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
-   "data": "2026-10-26",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-27"
-  },
-  {
-   "titulo": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-   "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-   "resumoFeed": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
-   "data": "2026-10-26",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-27"
-  },
-  {
-   "titulo": "Introducing GPT-6.1 Terra",
-   "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-   "resumoFeed": "Bringing fast and capable computer use to everyone",
-   "data": "2026-10-26",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-27"
   }
  ]
 }
