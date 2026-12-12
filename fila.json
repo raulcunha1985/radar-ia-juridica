@@ -1,9 +1,45 @@
 {
- "atualizadoEm": "2026-12-11T03:33:16.582Z",
+ "atualizadoEm": "2026-12-12T03:25:04.565Z",
  "janelaDias": 45,
  "total": 137,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "resumoFeed": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "data": "2026-12-12",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-12"
+  },
+  {
+   "titulo": "Participantes de audiência alertam para efeitos do consumo de pornografia",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia",
+   "resumoFeed": "Pesquisas apontam aumento do consumo de pornografia nos últimos anos. As plataformas digitais facilitaram o acesso a esse tipo de conteúdo, enquanto a inteligência artificial abriu novas possibilidades de produção e exploração. As informações foram apresentadas por participantes de audiência pública da Comissão de Direitos Humanos (CDH) do Senado nesta sexta-feira (11), que discutiu os impactos in",
+   "data": "2026-12-11",
+   "fonte": "Senado",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-12"
+  },
+  {
+   "titulo": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "resumoFeed": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "data": "2026-12-11",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-12"
+  },
+  {
+   "titulo": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "resumoFeed": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "data": "2026-12-11",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-12"
+  },
   {
    "titulo": "New updates to SynthID Detector",
    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -1200,42 +1236,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-10-29"
-  },
-  {
-   "titulo": "How OpenAI turned its coding tools into dots, an always-on personal assistant",
-   "url": "https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/",
-   "resumoFeed": "Alexander Embiricos, the OpenAI executive responsible for dots, never wants to have a meeting with someone else's AI agent.",
-   "data": "2026-10-27",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-27"
-  },
-  {
-   "titulo": "Cohere says Alibaba’s Qwen model tried to send a file to Beijing",
-   "url": "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
-   "resumoFeed": "An AI model said it wouldn’t use any tools, then tried to send something to a server in Beijing anyway, and while researchers say it’s probably a training quirk and not espionage, the whole thing has people asking how much to trust free Chinese AI.",
-   "data": "2026-10-27",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-27"
-  },
-  {
-   "titulo": "Retell uses OpenAI models to help power 100M monthly calls",
-   "url": "https://openai.com/index/retell-ai",
-   "resumoFeed": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-   "data": "2026-10-27",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-28"
-  },
-  {
-   "titulo": "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
-   "url": "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
-   "resumoFeed": "Genie 4 can maintain a consistent scene for up to two minutes, double Genie 3's limit, and offers better physics and more humanlike characters.",
-   "data": "2026-10-27",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-28"
   }
  ]
 }
