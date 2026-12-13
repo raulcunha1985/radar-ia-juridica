@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-12T03:25:04.565Z",
+ "atualizadoEm": "2026-12-13T02:02:02.194Z",
  "janelaDias": 45,
- "total": 137,
+ "total": 135,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
   {
@@ -12,6 +12,24 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-12"
+  },
+  {
+   "titulo": "Jurisdição algorítmica: dever de fundamentar não pode ser terceirizado",
+   "url": "https://conjur.com.br/2026-dez-12/jurisdicao-algoritmica-o-dever-de-fundamentar-nao-pode-ser-terceirizado/",
+   "resumoFeed": "A inteligência artificial já faz parte da rotina dos tribunais brasileiros. Ela tria processos, agrupa demandas repetitivas, sugere minutas e pesquisa precedentes em segundos. O ganho de produtividade é real e, num Judiciário com dezenas de milhões de processos em tramitação, difícil de desprezar. O Conselho Nacional de Justiça respondeu a esse cenário com a […] O post Jurisdição algorítmica: deve",
+   "data": "2026-12-12",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-13"
+  },
+  {
+   "titulo": "Advogado in house tem novos papéis com o avanço da IA",
+   "url": "https://conjur.com.br/2026-dez-12/advogado-in-house-tem-novos-papeis-com-o-avanco-da-ia/",
+   "resumoFeed": "Muito se discute sobre como a inteligência artificial está transformando a advocacia. Automação de atividades, elaboração de peças processuais, análise de documentos e ganhos de produtividade são temas recorrentes nesse debate. Entretanto, existe uma transformação igualmente relevante que merece maior atenção: o fortalecimento do papel estratégico dos advogados in house que atuam na gestão do […] ",
+   "data": "2026-12-12",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-13"
   },
   {
    "titulo": "Participantes de audiência alertam para efeitos do consumo de pornografia",
@@ -1200,42 +1218,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-10-30"
-  },
-  {
-   "titulo": "‘Claude, leia o prospecto da Anthropic e me diga quanto ela vale’",
-   "url": "https://conjur.com.br/2026-out-28/claude-leia-o-prospecto-da-anthropic-e-me-diga-quanto-ela-vale/",
-   "resumoFeed": "Numa oferta pública de distribuição de valores mobiliários, o prospecto é o documento em que o emissor reúne, sob sua responsabilidade, a informação de que o investidor precisa para decidir se compra. Nele estão o negócio, os números, os riscos e as regras da relação com o novo acionista. A Anthropic, criadora do Claude, protocolou […] O post ‘Claude, leia o prospecto da Anthropic e me diga quanto",
-   "data": "2026-10-28",
-   "fonte": "ConJur",
-   "trilha": "juridico",
-   "coletadoEm": "2026-10-28"
-  },
-  {
-   "titulo": "Voice AI in vogue: Nvidia releases new open transcription model",
-   "url": "https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/",
-   "resumoFeed": "Nvidia just released a free speech-to-text model that can transcribe up to 40 languages, but it only works on recordings, not live audio, so it’s a big step for meeting and medical transcription tools while still leaving real-time use to rivals like ElevenLabs.",
-   "data": "2026-10-28",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-28"
-  },
-  {
-   "titulo": "How we detect frontier model misalignment",
-   "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-   "resumoFeed": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-   "data": "2026-10-28",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-10-29"
-  },
-  {
-   "titulo": "Chrome’s AI-powered Autofill can now dig through your Gmail to fill out forms",
-   "url": "https://techcrunch.com/2026/10/28/chromes-ai-powered-autofill-can-now-dig-through-your-gmail-to-fill-out-forms/",
-   "resumoFeed": "The autofill update lets Chrome pull flight confirmations, tracking info, order details, and other information from your inbox, with your permission.",
-   "data": "2026-10-28",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-10-29"
   }
  ]
 }
