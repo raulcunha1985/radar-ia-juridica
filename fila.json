@@ -1,9 +1,81 @@
 {
- "atualizadoEm": "2026-12-15T07:42:36.451Z",
+ "atualizadoEm": "2026-12-16T04:45:54.096Z",
  "janelaDias": 45,
- "total": 128,
+ "total": 136,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "resumoFeed": "Muse app will be available only on iOS in India at launch",
+   "data": "2026-12-16",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Capacidades organizacionais e o futuro da advocacia: por que alguns escritórios vão prosperar e outros não?",
+   "url": "https://conjur.com.br/2026-dez-15/capacidades-organizacionais-e-o-futuro-da-advocacia-por-que-alguns-escritorios-vao-prosperar-e-outros-nao/",
+   "resumoFeed": "A crescente difusão da inteligência artificial ampliou o debate sobre o futuro das profissões jurídicas. No entanto, uma questão ainda pouco explorada diz respeito aos efeitos dessa transformação sobre a capacidade de inovação das organizações que prestam serviços jurídicos: os escritórios de advocacia. Por que alguns deles conseguem incorporar novas tecnologias e modificar seus modelos […] O post",
+   "data": "2026-12-15",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação",
+   "url": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
+   "resumoFeed": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica",
+   "data": "2026-12-15",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "CCJ aprova inclusão de conteúdo sobre inteligência artificial na formação de educadores",
+   "url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores",
+   "resumoFeed": "Projeto segue para o Senado, a menos que haja recurso para que seja votado antes no Plenário da Câmara",
+   "data": "2026-12-15",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "resumoFeed": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "data": "2026-12-15",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "resumoFeed": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "data": "2026-12-15",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "resumoFeed": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "data": "2026-12-15",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "resumoFeed": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "data": "2026-12-15",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
   {
    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
