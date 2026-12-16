@@ -1,13 +1,49 @@
 {
- "atualizadoEm": "2026-12-16T04:45:54.096Z",
+ "atualizadoEm": "2026-12-16T19:56:33.007Z",
  "janelaDias": 45,
- "total": 136,
+ "total": 140,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
   {
    "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
    "resumoFeed": "Muse app will be available only on iOS in India at launch",
+   "data": "2026-12-16",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Consultoria de investimentos com IA: quem responde pela recomendação da máquina?",
+   "url": "https://conjur.com.br/2026-dez-16/consultoria-de-investimentos-com-ia-quem-responde-pela-recomendacao-da-maquina/",
+   "resumoFeed": "Bancos, corretoras e plataformas de investimento no Brasil têm utilizado a inteligência artificial (IA) no atendimento a clientes pessoa física e, mais recentemente, na consultoria de investimentos. O Nubank lançou uma ferramenta de análise de carteiras e sugestão de alocações conforme o perfil e os objetivos declarados pelo cliente. Este mês, a XP anunciou um […] O post Consultoria de investiment",
+   "data": "2026-12-16",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "resumoFeed": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "data": "2026-12-16",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "resumoFeed": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "data": "2026-12-16",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "resumoFeed": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "data": "2026-12-16",
    "fonte": "TechCrunch — IA",
    "trilha": "players",
