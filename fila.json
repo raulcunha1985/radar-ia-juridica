@@ -1,9 +1,36 @@
 {
- "atualizadoEm": "2026-12-16T19:56:33.007Z",
+ "atualizadoEm": "2026-12-17T16:39:04.823Z",
  "janelaDias": 45,
- "total": 140,
+ "total": 144,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "LBCA lança área contra litigância abusiva e fraude processual na era da IA",
+   "url": "https://conjur.com.br/2026-dez-17/lbca-lanca-area-contra-litigancia-abusiva-e-fraude-processual-na-era-da-ia/",
+   "resumoFeed": "A Lee, Brock, Camargo Advogados (LBCA) anuncia a criação de uma nova área de serviços jurídicos (Scylla), voltada a combater a litigância abusiva e a fraude processual na era da Inteligência Artificial. A iniciativa responde a um cenário em que a IA, ao mesmo tempo em que transformou o contencioso, abriu espaço para novos riscos: […] O post LBCA lança área contra litigância abusiva e fraude proces",
+   "data": "2026-12-17",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-17"
+  },
+  {
+   "titulo": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "resumoFeed": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "data": "2026-12-17",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-17"
+  },
+  {
+   "titulo": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "resumoFeed": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "data": "2026-12-17",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-17"
+  },
   {
    "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -48,6 +75,15 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-16"
+  },
+  {
+   "titulo": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "resumoFeed": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "data": "2026-12-16",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-17"
   },
   {
    "titulo": "Capacidades organizacionais e o futuro da advocacia: por que alguns escritórios vão prosperar e outros não?",
