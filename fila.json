@@ -1,9 +1,54 @@
 {
- "atualizadoEm": "2026-12-17T16:39:04.823Z",
+ "atualizadoEm": "2026-12-18T16:17:35.298Z",
  "janelaDias": 45,
- "total": 144,
+ "total": 148,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Juíza manda Meta guardar dados de anúncios com deepfake de Drauzio Varella",
+   "url": "https://conjur.com.br/2026-dez-18/juiza-manda-meta-guardar-dados-de-anuncios-com-deepfake-de-drauzio-varella/",
+   "resumoFeed": "A juíza Adriana Cardoso dos Reis, da 37ª Vara Cível do Foro Central de São Paulo, determinou que a Meta, dona das redes Instagram, Facebook e WhatsApp, preserve todos os dados de anúncios fraudulentos que usam o nome do médico Drauzio Varella por meio de deepfakes [vídeos falsos que usam a imagem e a voz […] O post Juíza manda Meta guardar dados de anúncios com deepfake de Drauzio Varella apareceu",
+   "data": "2026-12-18",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+   "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+   "resumoFeed": "Vinicius Loures/Câmara dos Deputados Parlamentares na sessão conjunta do Congresso Nacional nesta quinta-feira (17) A votação do marco legal da inteligência artificial ( Projeto de Lei 2338/23 ) na Câmara dos Deputados deve ficar para a próxima segunda-feira (21), de acordo com o presidente da Mesa do Congresso Nacional, senador Davi Alcolumbre. O texto estava na pauta da Câmara nesta quinta-feira",
+   "data": "2026-12-18",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "resumoFeed": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "data": "2026-12-18",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "resumoFeed": "The feature is powered by a new model called GPT-Live-1.2",
+   "data": "2026-12-18",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Thinking Machines launches its real-time AI model in limited preview",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "resumoFeed": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "data": "2026-12-18",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
+  },
   {
    "titulo": "LBCA lança área contra litigância abusiva e fraude processual na era da IA",
    "url": "https://conjur.com.br/2026-dez-17/lbca-lanca-area-contra-litigancia-abusiva-e-fraude-processual-na-era-da-ia/",
@@ -30,6 +75,42 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-17"
+  },
+  {
+   "titulo": "Avanço do uso de inteligência artificial orienta novas ações do Judiciário",
+   "url": "https://www.cnj.jus.br/avanco-do-uso-de-inteligencia-artificial-orienta-novas-acoes-do-judiciario/",
+   "resumoFeed": "Em dois anos, o percentual de magistrados que utilizam inteligência artificial generativa (IAG) nas atividades profissionais passou de 13,3% para 84% entre os participantes de pesquisa realizada pelo Conselho Nacional de Justiça (CNJ). Entre os servidores, o índice saltou de 15,5% para 80,6%. Diante desse cenário, o Comitê Nacional de Inteligência Artificial do Judiciário vai […] The post Avanço d",
+   "data": "2026-12-17",
+   "fonte": "CNJ",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "resumoFeed": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "data": "2026-12-17",
+   "fonte": "Google — The Keyword",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Meta’s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "resumoFeed": "The same model powering Muse's voice interactions is now available to developers.",
+   "data": "2026-12-17",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "resumoFeed": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "data": "2026-12-17",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-18"
   },
   {
    "titulo": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -1254,51 +1335,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-04"
-  },
-  {
-   "titulo": "Introducing the Grid Protectors Program",
-   "url": "https://openai.com/index/grid-protectors-program",
-   "resumoFeed": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-   "data": "2026-11-02",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-02"
-  },
-  {
-   "titulo": "LifeVal",
-   "url": "https://openai.com/index/lifeval",
-   "resumoFeed": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-   "data": "2026-11-02",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-02"
-  },
-  {
-   "titulo": "42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’",
-   "url": "https://techcrunch.com/2026/11/02/42ai-comes-out-of-stealth-with-62-5m-and-a-world-model-that-can-predict-human-behavior/",
-   "resumoFeed": "Here's a question straight out of sci-fi: What if AI could predict what you were going to do before you decided to, even in a completely new situation?",
-   "data": "2026-11-02",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-02"
-  },
-  {
-   "titulo": "Rewarding defenders with bigger bug bounties",
-   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "resumoFeed": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-   "data": "2026-11-02",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-03"
-  },
-  {
-   "titulo": "Trajectory raises $45M to make AI model training accessible to nontechnical experts",
-   "url": "https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/",
-   "resumoFeed": "The one-year-old startup is now valued at $300 million.",
-   "data": "2026-11-02",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-03"
   }
  ]
 }
