@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-18T16:17:35.298Z",
+ "atualizadoEm": "2026-12-19T15:29:52.729Z",
  "janelaDias": 45,
  "total": 148,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
@@ -48,6 +48,24 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-18"
+  },
+  {
+   "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "resumoFeed": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "data": "2026-12-18",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-19"
+  },
+  {
+   "titulo": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "resumoFeed": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "data": "2026-12-18",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-19"
   },
   {
    "titulo": "LBCA lança área contra litigância abusiva e fraude processual na era da IA",
@@ -1317,24 +1335,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-05"
-  },
-  {
-   "titulo": "Anthropic is working on a system to prove AI models’ identity",
-   "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-   "resumoFeed": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from.",
-   "data": "2026-11-03",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-04"
-  },
-  {
-   "titulo": "Netflix’s new AI Discover tab helps you find something to watch based on your mood",
-   "url": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/",
-   "resumoFeed": "The first experimental feature under the tab will allow users to get recommendations based on what they're currently in the mood for.",
-   "data": "2026-11-03",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-04"
   }
  ]
 }
