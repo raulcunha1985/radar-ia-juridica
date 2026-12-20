@@ -1,9 +1,18 @@
 {
- "atualizadoEm": "2026-12-19T15:29:52.729Z",
+ "atualizadoEm": "2026-12-20T15:42:33.913Z",
  "janelaDias": 45,
- "total": 148,
+ "total": 146,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "resumoFeed": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "data": "2026-12-19",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-20"
+  },
   {
    "titulo": "Juíza manda Meta guardar dados de anúncios com deepfake de Drauzio Varella",
    "url": "https://conjur.com.br/2026-dez-18/juiza-manda-meta-guardar-dados-de-anuncios-com-deepfake-de-drauzio-varella/",
@@ -1308,33 +1317,6 @@
    "fonte": "Microsoft 365",
    "trilha": "players",
    "coletadoEm": "2026-11-24"
-  },
-  {
-   "titulo": "Daybreak Red is now available in AWS GovCloud (US-East)",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "resumoFeed": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-   "data": "2026-11-04",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-04"
-  },
-  {
-   "titulo": "Introducing Images 2.6",
-   "url": "https://openai.com/index/introducing-images-2-6",
-   "resumoFeed": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-   "data": "2026-11-04",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-05"
-  },
-  {
-   "titulo": "Almost no one uses AI agents to book their Uber, company says",
-   "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
-   "resumoFeed": "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent.",
-   "data": "2026-11-04",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-05"
   }
  ]
 }
