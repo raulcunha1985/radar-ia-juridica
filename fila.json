@@ -1,9 +1,27 @@
 {
- "atualizadoEm": "2026-12-21T19:50:16.007Z",
+ "atualizadoEm": "2026-12-22T17:34:33.576Z",
  "janelaDias": 45,
  "total": 142,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "resumoFeed": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "data": "2026-12-22",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-22"
+  },
+  {
+   "titulo": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "resumoFeed": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "data": "2026-12-22",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-22"
+  },
   {
    "titulo": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
    "url": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
@@ -48,6 +66,24 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-21"
+  },
+  {
+   "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "resumoFeed": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "data": "2026-12-21",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-22"
+  },
+  {
+   "titulo": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "resumoFeed": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "data": "2026-12-21",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-22"
   },
   {
    "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -1244,42 +1280,6 @@
    "data": "2026-11-07",
    "fonte": "ConJur",
    "trilha": "juridico",
-   "coletadoEm": "2026-11-07"
-  },
-  {
-   "titulo": "After blocking Muse, Amazon now lets users text Alexa to help them shop",
-   "url": "https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/",
-   "resumoFeed": "Amazon said that the feature will roll out to millions of users in coming weeks.",
-   "data": "2026-11-06",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-06"
-  },
-  {
-   "titulo": "Underdog shows off a 32MB speech model in new demo",
-   "url": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
-   "resumoFeed": "Despite its small size, Underdog's new model can generate both speech and music.",
-   "data": "2026-11-06",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-06"
-  },
-  {
-   "titulo": "Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M",
-   "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
-   "resumoFeed": "Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source.",
-   "data": "2026-11-06",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-06"
-  },
-  {
-   "titulo": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-   "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-   "resumoFeed": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers.",
-   "data": "2026-11-06",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
    "coletadoEm": "2026-11-07"
   }
  ]
