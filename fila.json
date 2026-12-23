@@ -1,9 +1,36 @@
 {
- "atualizadoEm": "2026-12-22T17:34:33.576Z",
+ "atualizadoEm": "2026-12-23T17:23:55.660Z",
  "janelaDias": 45,
- "total": 142,
+ "total": 146,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Marco da IA: remuneração do jornalismo não pode ser privilégio da grande mídia",
+   "url": "https://conjur.com.br/2026-dez-23/marco-da-ia-remuneracao-do-jornalismo-nao-pode-ser-privilegio-da-grande-midia/",
+   "resumoFeed": "A IA que resume a notícia de hoje aprendeu com a reportagem de ontem. Em fevereiro, a Câmara dos Deputados deve decidir quem será pago por isso. O capítulo de direitos autorais do PL 2.338/2023, o marco legal da inteligência artificial, prevê que quem desenvolve IA generativa remunere os titulares do conteúdo protegido que utiliza, […] O post Marco da IA: remuneração do jornalismo não pode ser pri",
+   "data": "2026-12-23",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-23"
+  },
+  {
+   "titulo": "Procura-se o acusado no marco legal da IA. O juiz também sumiu",
+   "url": "https://conjur.com.br/2026-dez-23/procura-se-o-acusado-no-marco-legal-da-ia-o-juiz-tambem-sumiu/",
+   "resumoFeed": "Em 16 de dezembro, perguntamos aqui nesta ConJur a quem o acusado pode recorrer quando ninguém consegue explicar a máquina que produziu a prova contra ele [1]. Poucas horas depois, às 19h12, a Câmara dos Deputados recebeu a nova versão do marco legal da inteligência artificial, que seria o lugar natural para uma resposta [2]. […] O post Procura-se o acusado no marco legal da IA. O juiz também sumi",
+   "data": "2026-12-23",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-23"
+  },
+  {
+   "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+   "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+   "resumoFeed": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais",
+   "data": "2026-12-23",
+   "fonte": "Câmara — Ciência e Tecnologia",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-23"
+  },
   {
    "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -21,6 +48,24 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-12-22"
+  },
+  {
+   "titulo": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "resumoFeed": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "data": "2026-12-22",
+   "fonte": "OpenAI",
+   "trilha": "players",
+   "coletadoEm": "2026-12-23"
+  },
+  {
+   "titulo": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "resumoFeed": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "data": "2026-12-22",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2026-12-23"
   },
   {
    "titulo": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
@@ -1272,15 +1317,6 @@
    "fonte": "OpenAI",
    "trilha": "players",
    "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "O que é vibe lawyering? O futuro da advocacia quando a IA já respondeu",
-   "url": "https://conjur.com.br/2026-nov-07/o-que-e-vibe-lawyering-o-futuro-da-advocacia-quando-a-ia-ja-respondeu/",
-   "resumoFeed": "Antes de chegar ao escritório A comunidade jurídica tem dedicado especial atenção à ação civil ajuizada pela OAB de São Paulo, em 7 de outubro de 2026, contra a Enter, empresa que oferece inteligência artificial (IA) para atividades jurídicas. De um lado, a Ordem pede garantias de supervisão efetiva por advogados, transparência e proteção de […] O post O que é vibe lawyering ? O futuro da advocaci",
-   "data": "2026-11-07",
-   "fonte": "ConJur",
-   "trilha": "juridico",
-   "coletadoEm": "2026-11-07"
   }
  ]
 }
