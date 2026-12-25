@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-24T17:18:01.593Z",
+ "atualizadoEm": "2026-12-25T17:15:10.018Z",
  "janelaDias": 45,
- "total": 147,
+ "total": 142,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
   {
@@ -1281,51 +1281,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-11"
-  },
-  {
-   "titulo": "ChatGPT Enterprise now available in AWS Marketplace",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "resumoFeed": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-   "data": "2026-11-09",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-09"
-  },
-  {
-   "titulo": "Kuken Industries searches 70 years of drawings in minutes",
-   "url": "https://openai.com/index/kuken",
-   "resumoFeed": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-   "data": "2026-11-09",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-09"
-  },
-  {
-   "titulo": "Meta releases Muse Ember, a new lightweight model for agent execution",
-   "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
-   "resumoFeed": "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna.",
-   "data": "2026-11-09",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-09"
-  },
-  {
-   "titulo": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-   "url": "https://openai.com/index/control-room",
-   "resumoFeed": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-   "data": "2026-11-09",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-10"
-  },
-  {
-   "titulo": "How VistaPrint helps small businesses get the word out",
-   "url": "https://openai.com/ads/customers/vistaprint",
-   "resumoFeed": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-   "data": "2026-11-09",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
   }
  ]
 }
