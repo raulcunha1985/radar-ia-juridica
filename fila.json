@@ -1,9 +1,18 @@
 {
- "atualizadoEm": "2026-12-25T17:15:10.018Z",
+ "atualizadoEm": "2026-12-26T16:27:47.067Z",
  "janelaDias": 45,
- "total": 142,
+ "total": 135,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Uma IA que fala português, mas conhece pouco do Brasil",
+   "url": "https://conjur.com.br/2026-dez-26/uma-ia-que-fala-portugues-mas-conhece-pouco-do-brasil/",
+   "resumoFeed": "Se o Congresso quisesse convencer as gigantes da inteligência artificial a excluir o Brasil e a cultura brasileira dos seus próximos modelos, dificilmente encontraria instrumento mais eficaz que a regra de remuneração de autores proposta na mais nova versão do projeto de lei que regula a inteligência artificial em discussão na Câmara dos Deputados (PL […] O post Uma IA que fala português, mas conh",
+   "data": "2026-12-26",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-26"
+  },
   {
    "titulo": "Marco da IA: remuneração do jornalismo não pode ser privilégio da grande mídia",
    "url": "https://conjur.com.br/2026-dez-23/marco-da-ia-remuneracao-do-jornalismo-nao-pode-ser-privilegio-da-grande-midia/",
@@ -1209,78 +1218,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-12"
-  },
-  {
-   "titulo": "Google broadens its AI hardware portfolio with two new specialized chips",
-   "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
-   "resumoFeed": "Google's new tensor processing units (TPUs) broaden its chip portfolio to more use cases: confidential model training and more memory capacity.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-10"
-  },
-  {
-   "titulo": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
-   "url": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
-   "resumoFeed": "Users can now interact with Meta’s AI assistant through voice calls, text messages, or dictation on their Apple Watch.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-10"
-  },
-  {
-   "titulo": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
-   "url": "https://techcrunch.com/2026/11/10/after-challenging-googles-android-with-cyanogen-its-co-founder-takes-aim-at-windows-for-ai-era/",
-   "resumoFeed": "Kora is set to launch as a free-to-use alternative to Windows, targeting users who rely heavily on AI models and agents.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-10"
-  },
-  {
-   "titulo": "Otter AI can now follow conversations across 30+ languages",
-   "url": "https://techcrunch.com/2026/11/09/otter-ai-can-now-follow-conversations-across-30-languages/",
-   "resumoFeed": "Otter AI just added support for 27 languages and revealed an upcoming feature that can follow along if speakers switch between languages.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-10"
-  },
-  {
-   "titulo": "Introducing Businesses in ChatGPT",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "resumoFeed": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-   "data": "2026-11-10",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-11"
-  },
-  {
-   "titulo": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "url": "https://openai.com/index/singapore-airlines-travel-work",
-   "resumoFeed": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-   "data": "2026-11-10",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-11"
-  },
-  {
-   "titulo": "PSI is trying to make a business out of AI-driven scientific discovery",
-   "url": "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/",
-   "resumoFeed": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-11"
-  },
-  {
-   "titulo": "Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot",
-   "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
-   "resumoFeed": "Amazon-owned Ring is pushing into robotics with the launch of a home security drone and a rolling robot designed to patrol and protect businesses.",
-   "data": "2026-11-10",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-11"
   }
  ]
 }
