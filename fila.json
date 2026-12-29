@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-28T20:50:47.705Z",
+ "atualizadoEm": "2026-12-29T18:05:35.396Z",
  "janelaDias": 45,
- "total": 130,
+ "total": 126,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
   {
@@ -1137,42 +1137,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-15"
-  },
-  {
-   "titulo": "Caso Meta expõe urgência de fiscalizar governança dos algoritmos em eleições",
-   "url": "https://conjur.com.br/2026-nov-13/caso-meta-expoe-urgencia-de-fiscalizar-governanca-dos-algoritmos-em-eleicoes/",
-   "resumoFeed": "O Direito Eleitoral não pode mais restringir sua preocupação à licitude de mensagens políticas ou à regularidade dos mecanismos de propaganda eleitoral. Deve alcançar também as estruturas tecnológicas que definem a sua circulação e exigir governança algorítmica transparente. Essa é a conclusão que sobressai diante do caso da Meta, empresa dona do WhatsApp, Facebook e […] O post Caso Meta expõe urg",
-   "data": "2026-11-13",
-   "fonte": "ConJur",
-   "trilha": "juridico",
-   "coletadoEm": "2026-11-13"
-  },
-  {
-   "titulo": "Introducing ChatGPT Wallet",
-   "url": "https://openai.com/index/introducing-chatgpt-wallet",
-   "resumoFeed": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-   "data": "2026-11-13",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-13"
-  },
-  {
-   "titulo": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-   "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-   "resumoFeed": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
-   "data": "2026-11-13",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-13"
-  },
-  {
-   "titulo": "AI agent startup LangChain hits $3B valuation",
-   "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-   "resumoFeed": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith.",
-   "data": "2026-11-13",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-14"
   }
  ]
 }
