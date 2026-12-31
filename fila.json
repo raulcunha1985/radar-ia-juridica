@@ -1,9 +1,18 @@
 {
- "atualizadoEm": "2026-12-30T21:51:44.388Z",
+ "atualizadoEm": "2026-12-31T17:55:45.939Z",
  "janelaDias": 45,
  "total": 125,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "Acusação de exploração infantil feita por algoritmo precisa de prova",
+   "url": "https://conjur.com.br/2026-dez-31/acusacao-de-exploracao-infantil-feita-por-algoritmo-precisa-de-prova/",
+   "resumoFeed": "Uma pessoa abre o celular e descobre que perdeu a conta em uma rede social. O aviso diz que ela violou a política sobre exploração sexual de crianças. Não aponta foto, mensagem, data nem link. Às vezes, nem oferece recurso. Em 2026, essa situação chegou a tribunais de vários estados, e as respostas permitem desenhar […] O post Acusação de exploração infantil feita por algoritmo precisa de prova ap",
+   "data": "2026-12-31",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2026-12-31"
+  },
   {
    "titulo": "Metadados: o que a advocacia ainda não sabe sobre os próprios processos",
    "url": "https://conjur.com.br/2026-dez-28/metadados-o-que-a-advocacia-ainda-nao-sabe-sobre-os-proprios-processos/",
@@ -1119,15 +1128,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "A step toward defining the Standard Model on a lattice",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "resumoFeed": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-   "data": "2026-11-15",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-16"
   }
  ]
 }
