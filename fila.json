@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-31T17:55:45.939Z",
+ "atualizadoEm": "2027-01-01T18:16:07.603Z",
  "janelaDias": 45,
- "total": 125,
+ "total": 120,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
   {
@@ -12,6 +12,15 @@
    "fonte": "ConJur",
    "trilha": "juridico",
    "coletadoEm": "2026-12-31"
+  },
+  {
+   "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "resumoFeed": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "data": "2026-12-31",
+   "fonte": "TechCrunch — IA",
+   "trilha": "players",
+   "coletadoEm": "2027-01-01"
   },
   {
    "titulo": "Metadados: o que a advocacia ainda não sabe sobre os próprios processos",
@@ -1074,60 +1083,6 @@
    "fonte": "TechCrunch — IA",
    "trilha": "players",
    "coletadoEm": "2026-11-18"
-  },
-  {
-   "titulo": "Our first phase of embedded assessments",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "resumoFeed": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-   "data": "2026-11-16",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-16"
-  },
-  {
-   "titulo": "More ways to move care forward with ChatGPT for Healthcare",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "resumoFeed": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-   "data": "2026-11-16",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-16"
-  },
-  {
-   "titulo": "The King’s Trust and OpenAI launch £1m partnership",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "resumoFeed": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "data": "2026-11-16",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-16"
-  },
-  {
-   "titulo": "California state AG sues OpenAI over rogue agent incidents",
-   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-   "resumoFeed": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident",
-   "data": "2026-11-16",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-16"
-  },
-  {
-   "titulo": "At Holiday Extras, dots get to work before anyone asks",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "resumoFeed": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-   "data": "2026-11-16",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-   "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-   "resumoFeed": "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA.",
-   "data": "2026-11-16",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
   }
  ]
 }
