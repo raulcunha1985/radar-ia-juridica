@@ -1,9 +1,18 @@
 {
- "atualizadoEm": "2027-01-01T18:16:07.603Z",
+ "atualizadoEm": "2027-01-02T16:56:04.330Z",
  "janelaDias": 45,
- "total": 120,
+ "total": 111,
  "observacao": "Matéria-prima bruta para curadoria. Os resumos vêm do próprio feed e NÃO devem ser publicados como texto próprio — servem só para o modelo julgar relevância e redigir resumo autoral.",
  "itens": [
+  {
+   "titulo": "A inteligência artificial e a força não normativa da Constituição",
+   "url": "https://conjur.com.br/2027-jan-02/a-inteligencia-artificial-e-a-forca-nao-normativa-da-constituicao/",
+   "resumoFeed": "Já podemos dormir tranquilos? Às vésperas do Natal, um dos fundadores da Anthropic teve a gentileza de nos recomendar que aproveitássemos as festividades de fim de ano para dormir um pouco. E é bem possível que estivéssemos dormindo melhor se Jack Clark tivesse tido a delicadeza de guardar para si o que acabara de dizer […] O post A inteligência artificial e a força não normativa da Constituição a",
+   "data": "2027-01-02",
+   "fonte": "ConJur",
+   "trilha": "juridico",
+   "coletadoEm": "2027-01-02"
+  },
   {
    "titulo": "Acusação de exploração infantil feita por algoritmo precisa de prova",
    "url": "https://conjur.com.br/2026-dez-31/acusacao-de-exploracao-infantil-feita-por-algoritmo-precisa-de-prova/",
@@ -993,96 +1002,6 @@
    "fonte": "OpenAI",
    "trilha": "players",
    "coletadoEm": "2026-11-19"
-  },
-  {
-   "titulo": "Introducing GPT-6.2 Astra and Sol",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "resumoFeed": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-   "data": "2026-11-17",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Introducing OpenAI for Chile",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "resumoFeed": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "data": "2026-11-17",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "resumoFeed": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "data": "2026-11-17",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Put Gemini to work for you",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "resumoFeed": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-   "data": "2026-11-17",
-   "fonte": "Google — The Keyword",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-   "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-   "resumoFeed": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
-   "data": "2026-11-17",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "As decision model use skyrockets, is customization the next frontier?",
-   "url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
-   "resumoFeed": "Sqwish Labs has a new wrinkle on the decision model: Train it with your own data to max its capabilities.",
-   "data": "2026-11-17",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
-   "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-   "resumoFeed": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases.",
-   "data": "2026-11-17",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Spotify’s new tool aims to stop deepfakes from being attributed to real artists",
-   "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
-   "resumoFeed": "The update comes as Billboard reported last month that Sony Music had requested the removal of more than 260,000 deepfake songs from digital platforms, nearly double the number the label disclosed in March.",
-   "data": "2026-11-17",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-17"
-  },
-  {
-   "titulo": "Introducing ChatGPT for Sales",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "resumoFeed": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "data": "2026-11-17",
-   "fonte": "OpenAI",
-   "trilha": "players",
-   "coletadoEm": "2026-11-18"
-  },
-  {
-   "titulo": "Model ML raises $250M to automate investment banking grunt work",
-   "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-   "resumoFeed": "The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update financial models and presentations when new developments affect their analysis.",
-   "data": "2026-11-17",
-   "fonte": "TechCrunch — IA",
-   "trilha": "players",
-   "coletadoEm": "2026-11-18"
   }
  ]
 }
